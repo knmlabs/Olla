@@ -30,35 +30,35 @@
   </p>
 </div>
 
-[Olla](https://tensorfoundry.io/products/olla) is a high-performance, low-overhead, low-latency LLM trading infrastructure. It intelligently routes LLM requests across self-hosted inference nodes with a [wide variety](https://putrkobey.github.io/olla/integrations/overview/) of natively supported endpoints and extensible enough to support others. Olla provides model discovery and unified model catalogues within each provider, enabling seamless routing to available models on compatible endpoints.
+Olla is a self-hosted LLM load balancer designed for reliable inference and autonomous on-chain trading workflows. It works alongside API gateways like [LiteLLM](https://github.com/BerriAI/litellm) or orchestration platforms like [GPUStack](https://github.com/gpustack/gpustack), making your **existing** LLM infrastructure reliable through intelligent routing and failover.
 
-Olla works alongside API gateways like [LiteLLM](https://github.com/BerriAI/litellm) or orchestration platforms like [GPUStack](https://github.com/gpustack/gpustack), focusing on making your **existing** LLM infrastructure reliable through intelligent routing and failover. You can choose between two proxy engines: **Sherpa** for simplicity and maintainability or **Olla** for maximum performance with advanced features like circuit breakers and connection pooling.
+Designed to support continuous market analysis, agent-driven decision-making and on-chain trade execution, Olla offers two proxy engines: **Sherpa** for simplicity and maintainability or **Olla** for maximum performance with advanced features like circuit breakers and connection pooling.
 
 ![Olla Single OpenAI](assets/diagrams/features.excalidraw.png)
 
-Single CLI application and config file is all you need to go [Olla](https://tensorfoundry.io/products/olla)!
+A single CLI application and config file is all you need to get started with [Olla](https://tensorfoundry.io/products/olla).
 
 For large GPU deployments, enterprise and data centre use, see [TensorFoundry FoundryOS](https://tensorfoundry.io/products/foundryos). For an inference control plane, consider [Alloy](https://tensorfoundry.io/products/alloy).
 
 ## Key Features
 
-- **🔄 Smart Load Balancing**: [Priority-based routing](https://putrkobey.github.io/olla/concepts/load-balancing/) with automatic failover and connection retry
-- **📌 Sticky Sessions**: [KV-cache-aware affinity routing](https://putrkobey.github.io/olla/concepts/sticky-sessions/) that pins multi-turn conversations to the same backend
+- **🔄 Smart Load Balancing**: [Priority-based routing](https://putrkobey.github.io/olla/concepts/load-balancing/) with automatic failover and connection retry for uninterrupted agent inference
+- **📌 Sticky Sessions**: [KV-cache-aware affinity routing](https://putrkobey.github.io/olla/concepts/sticky-sessions/) that preserves context across multi-step trading and reasoning workflows
 - **🔍 Smart Model Unification**: [Per-provider unification + OpenAI-compatible cross-provider routing](https://putrkobey.github.io/olla/concepts/model-unification/)
 - **⚡ Dual Proxy Engines**: [Sherpa (simple) and Olla (high-performance)](https://putrkobey.github.io/olla/concepts/proxy-engines/)
-- **🎯 Advanced Filtering**: [Profile and model filtering](https://putrkobey.github.io/olla/configuration/filters/) with glob patterns for precise control
+- **🔗 On-Chain Trading Workflows**: Supports integration with autonomous agents, blockchain RPC endpoints and external trade execution systems
+- **🎯 Advanced Filtering**: [Profile and model filtering](https://putrkobey.github.io/olla/configuration/filters/) with glob patterns for precise control over inference workloads
 - **💊 Health Monitoring**: [Continuous endpoint health checks](https://putrkobey.github.io/olla/concepts/health-checking/) with circuit breakers and automatic recovery
-- **🔁 Intelligent Retry**: Automatic retry on connection failures with immediate transparent endpoint failover
+- **🔁 Intelligent Retry**: Automatic retry on inference connection failures with immediate transparent endpoint failover
 - **🔧 Self-Healing**: Automatic model discovery refresh when endpoints recover
-- **📊 Request Tracking**: Detailed response headers and [statistics](https://putrkobey.github.io/olla/api-reference/overview/#response-headers)
+- **📊 Request Tracking**: Detailed response headers and [statistics](https://putrkobey.github.io/olla/api-reference/overview/#response-headers) for monitoring agent inference performance
 - **⚡🔄 Anthropic Messages API**: [Passthrough for backends with native support; automatic translation for others](https://putrkobey.github.io/olla/integrations/api-translation/anthropic/)
 - **🔐 Backend Authentication**: [Outbound auth](https://putrkobey.github.io/olla/configuration/endpoint-auth/) for local backends requiring API keys, bearer tokens, or basic auth
-- **🛡️ Production Ready**: Rate limiting, request size limits, optional CORS for browser clients, configurable proxy/server timeouts, graceful shutdown
-- **⚡ High Performance**: Sub-millisecond endpoint selection with lock-free atomic stats
-- **🎯 LLM-Optimised**: Streaming-first design with optimised timeouts for long inference
-- **⚙️ High Performance**: Designed to be very [lightweight & efficient](https://putrkobey.github.io/olla/configuration/practices/performance/), runs on less than 50Mb RAM.
+- **🛡️ Production Ready**: Rate limiting, request size limits, optional CORS, configurable proxy/server timeouts and graceful shutdown
+- **⚡ High Performance**: Sub-millisecond endpoint selection with lock-free atomic stats, ideal for latency-sensitive trading agents
+- **🎯 LLM-Optimised**: Streaming-first design with optimised timeouts for continuous market analysis and long inference workloads
+- **⚙️ Lightweight & Efficient**: Designed to be [resource-efficient](https://putrkobey.github.io/olla/configuration/practices/performance/), running on less than 50MB RAM
 - **📈 Admin Dashboard**: [Read-only fleet overview](https://putrkobey.github.io/olla/configuration/dashboard/) embedded in the binary at `/internal/ui/`, on by default and loopback-only
-
 ## Herd Dashboard
 
 Olla ships with an embedded (v0.0.29+), read-only dashboard at `/internal/ui/` - fleet health, per-endpoint latency and the discovered model inventory, served straight from the binary. No extra port, no separate web server, on by default and loopback-only.
@@ -110,6 +110,17 @@ Olla runs on multiple platforms and architectures:
 | macOS    | ✅ | ✅ | Intel and Apple Silicon (M1/M2/M3/M4) |
 | Windows  | ✅ | ✅ | Windows 10/11 and Windows on ARM |
 | Docker   | ✅ | ✅ | Multi-architecture images (amd64/arm64) |
+
+
+## Metadata & developer wallet
+
+| Public reference | Address and status |
+| --- | --- |
+| **KNM Labs compute token CA** | `TBA` 
+| **Developer wallet** | `B1YxhZpFuLfo1Q4QHMoVpFBXHxHLNrw4drWzymQVv9KJ` · Project-designated public wallet. |
+| **Fee Treasury** | KMNLabs Github Solana Wallet |
+
+
 
 ## Quick Start
 
