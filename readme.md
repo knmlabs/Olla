@@ -1,5 +1,5 @@
 <div align="center">
- Olla Ollama by KMN Labs 
+ Olla Ollama by KNM Labs 
   
   <p>
     <a href="https://github.com/putrkobey/Olla/blob/master/LICENSE"><img src="https://img.shields.io/github/license/putrkobey/Olla" alt="License"></a>
