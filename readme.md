@@ -117,7 +117,7 @@ Olla runs on multiple platforms and architectures:
 | Public reference | Address and status |
 | --- | --- |
 | **KNM Labs compute token CA** | `TBA` 
-| **Developer wallet** | `B1YxhZpFuLfo1Q4QHMoVpFBXHxHLNrw4drWzymQVv9KJ` · Project-designated public wallet. |
+| **Developer wallet** | `B1YxhZpFuLfo1Q4QHMoVpFBXHxHLNrw4drWzymQVv9KJ`|
 | **Fee Treasury** | KMNLabs Github Solana Wallet |
 
 
