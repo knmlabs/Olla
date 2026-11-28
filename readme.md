@@ -30,7 +30,7 @@
   </p>
 </div>
 
-Olla is a self-hosted LLM load balancer designed for reliable inference and autonomous on-chain trading workflows. It works alongside API gateways like [LiteLLM](https://github.com/BerriAI/litellm) or orchestration platforms like [GPUStack](https://github.com/gpustack/gpustack), making your **existing** LLM infrastructure reliable through intelligent routing and failover.
+Olla is a self-hosted LLM load balancer designed for reliable inference and autonomous on-chain trading workflows. It works alongside API gateways like [LiteLLM](https://github.com/BerriAI/litellm) or orchestration platforms like [GPUStack](https://github.com/gpustack/gpustack), making OllaLLM infrastructure reliable through intelligent routing and failover.
 
 Designed to support continuous market analysis, agent-driven decision-making and on-chain trade execution, Olla offers two proxy engines: **Sherpa** for simplicity and maintainability or **Olla** for maximum performance with advanced features like circuit breakers and connection pooling.
 
