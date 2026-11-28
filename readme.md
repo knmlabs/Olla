@@ -106,7 +106,7 @@ about how they compare [Olla vs LiteLLM](https://tensorfoundry.io/blog/olla-vs-l
 | --- | --- |
 | **KNM Labs compute token CA** | `TBA` 
 | **Developer wallet** | `B1YxhZpFuLfo1Q4QHMoVpFBXHxHLNrw4drWzymQVv9KJ`|
-| **Fee Treasury** | KMNLabs Github Solana Wallet |
+| **Fee Treasury** | KNMLabs Github Solana Wallet |
 
 
 ## Platform Support
