@@ -1,5 +1,5 @@
 <div align="center">
-  **KMN Labs presents Olla Ollama**
+  KMN Labs presents Olla Ollama
   <p>
     <a href="https://github.com/putrkobey/Olla/blob/master/LICENSE"><img src="https://img.shields.io/github/license/putrkobey/Olla" alt="License"></a>
     <a href="https://golang.org/"><img src="https://img.shields.io/github/go-mod/go-version/putrkobey/Olla" alt="Go"></a>
