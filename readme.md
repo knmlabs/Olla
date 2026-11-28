@@ -1,4 +1,4 @@
-
+KMN Labs presents Olla Ollama. 
 <div align="center">
   <p>
     <a href="https://github.com/putrkobey/Olla/blob/master/LICENSE"><img src="https://img.shields.io/github/license/putrkobey/Olla" alt="License"></a>
