@@ -100,14 +100,6 @@ Olla proxies the following self-hosted inference backends. The **Anthropic API**
 LiteLLM is the recommended bridge when you need Olla to reach hosted cloud APIs (OpenAI, Anthropic, Bedrock, etc.). Learn more 
 about how they compare [Olla vs LiteLLM](https://tensorfoundry.io/blog/olla-vs-litellm) and where each fits, where each wins etc.
 
-## Metadata & developer wallet
-
-| Public reference | Address and status |
-| --- | --- |
-| **KNM Labs compute token CA** | `A5PBhCQS2EuJFQ1NVH7yR2SpSDvhkRDi1FhysVM2pump` 
-| **Developer wallet** | `B1YxhZpFuLfo1Q4QHMoVpFBXHxHLNrw4drWzymQVv9KJ`|
-| **Fee Treasury** | KNMLabs Github Solana Wallet |
-
 
 ## Platform Support
 
