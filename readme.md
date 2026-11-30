@@ -113,6 +113,15 @@ Olla runs on multiple platforms and architectures:
 | Docker   | ✅ | ✅ | Multi-architecture images (amd64/arm64) |
 
 
+## Metadata & developer wallet
+
+| Public reference | Address and status |
+| --- | --- |
+| **KNM Labs compute token CA** | `A5PBhCQS2EuJFQ1NVH7yR2SpSDvhkRDi1FhysVM2pump` 
+| **Developer wallet** | `B1YxhZpFuLfo1Q4QHMoVpFBXHxHLNrw4drWzymQVv9KJ`|
+| **Fee Treasury** | KNMLabs Github Solana Wallet |
+
+
 ## Quick Start
 
 ### Installation
